@@ -20,13 +20,11 @@ cd lancam
 go build -o lancam main.go
 ```
 
-### Option 3: Download Binary
-You can download the latest pre-compiled binary for your architecture from the [GitHub Releases](https://github.com/felipemarinho97/lancam/releases) page.
+### Option 3: Install Script (Recommended)
+This script automatically detects your architecture, downloads the latest binary, and makes it executable.
 
 ```bash
-# Example for Linux amd64
-wget https://github.com/felipemarinho97/lancam/releases/latest/download/lancam_linux_amd64 -O lancam
-chmod +x lancam
+curl -sfL https://raw.githubusercontent.com/felipemarinho97/lancam/main/install.sh | sh
 ```
 
 ## Prerequisites
