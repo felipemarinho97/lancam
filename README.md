@@ -20,7 +20,7 @@ cd lancam
 go build -o lancam main.go
 ```
 
-### Option 3: Install Script (Recommended)
+### Option 3: Install Script
 This script automatically detects your architecture, downloads the latest binary, and makes it executable.
 
 ```bash
