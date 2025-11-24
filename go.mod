@@ -1,4 +1,4 @@
-module github.com/felipemarinho97/videolan
+module github.com/felipemarinho97/lancam
 
 go 1.22.2
 
